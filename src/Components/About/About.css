@@ -1,0 +1,24 @@
+.about {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+
+}
+
+.featuredItem {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+
+}
+
+.aboutitem{
+  width: 95%;
+  display: flex;
+  margin: 1rem auto;
+  justify-content: center;
+}
+
+.widgetsm{
+  height: 500px;
+  width: 500px;
+}

@@ -12,7 +12,6 @@ const columns = [
     sortable: true,
     floatingFilter: true,
   },
-
   {
     field: "_year",
     headerName: "Year",

@@ -6,6 +6,10 @@
   font-family: "Lato", sans-serif;
 }
 
+.App{
+  width: 100%;
+}
+
 .container {
   display: flex;
   margin-top: 8px;

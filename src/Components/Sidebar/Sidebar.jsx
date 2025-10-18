@@ -3,7 +3,8 @@ import "./Sidebar.css"
 import { Link } from "react-router-dom"
 import {
   TrendingUp,
-  Inventory2
+  Inventory2,
+  Inventory
 } from "@mui/icons-material"
 
 
@@ -24,6 +25,12 @@ function Sidebar() {
               <li className="sidebarListItem">
                 <Inventory2 className="sidebarIcon" />
                 Products
+              </li>
+            </Link>
+            <Link to="/fertilizer" className="link">
+              <li className="sidebarListItem">
+                <Inventory className="sidebarIcon" />
+                About Fertilizer
               </li>
             </Link>
 

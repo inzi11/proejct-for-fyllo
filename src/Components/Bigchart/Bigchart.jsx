@@ -86,12 +86,16 @@ function Bigchart({
     setMonthvalue(e.target.value)
   }
 
+ 
+
   let chartData = data.filter((obj) => {
     if (obj["state"] === statevalue && obj["month"] === monthvalue) {
       return true
     }
     return false
   })
+  
+  console.log(chartData);
   for (let element of chartData) {
     element["requirement_in_mt_"] = parseFloat(element["requirement_in_mt_"])
     element["availability_in_mt_"] = parseFloat(element["availability_in_mt_"])

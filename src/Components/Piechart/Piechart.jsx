@@ -36,7 +36,7 @@ function Piechart({ data, title, dataKey }) {
   return (
     <div className="piechart">
       <h3 className="piechartTitle">{title}</h3>
-      <PieChart width={500} height={500} aspect={2 / 1}>
+      <PieChart width={500} height={500} aspect={2/1}>
         <Pie
           data={chartData}
           cx={250}

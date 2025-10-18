@@ -3,6 +3,7 @@ import "./Featured.css"
 import Chart from "../Chart/Chart"
 import Bigchart from "../Bigchart"
 import Piechart from "../Piechart"
+import Avail from "../AvailabilityByState/Avail.js"
 
 function Featured() {
   return (
@@ -20,11 +21,22 @@ function Featured() {
           dataKey="availability_in_mt_"
         />
       </div>
+
       <Bigchart
         data={data}
         title="Product Availability and Requirements"
         grid
       />
+
+
+      <div className="featuredAvail">
+        <Avail
+          data={data}
+          title="Total Fertilizer Availability by State"
+          dataKey="availability_in_mt_"
+        />
+      </div>
+      
       <div className="featuredItem">
         <div className="widgetsm">
           <Chart

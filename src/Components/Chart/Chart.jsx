@@ -46,8 +46,8 @@ function Chart({
       </div>
       <ResponsiveContainer width="100%" height="100%" aspect={2/1}>
         <BarChart
-          width={700}
-          height={300}
+          width={600}
+          height={250}
           data={a[view]}
           margin={{
             top: 5,
